@@ -8,12 +8,6 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
 ---
-
-## 🖼️ Preview
-
-![Screenshot do Projeto](caminho-para-sua-imagem.png)
-*(Substitua este texto pelo link de um print da tela do seu site)*
-
 ## 📄 Sobre o Projeto
 
 O **Tempo AR** é uma aplicação web de previsão do tempo desenvolvida com foco em UI/UX moderno e vibrante. O projeto consome a API do OpenWeatherMap para fornecer dados precisos e utiliza bibliotecas de visualização para tornar a experiência do usuário informativa e agradável.
